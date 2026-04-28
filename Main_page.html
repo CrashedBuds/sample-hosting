@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Domain Hosting sample with database</title>
+</head>
+<body>
+    <h1 style="text-align: center">Sample Domain Hosting with database</h1>
+    <h1 style="text-align: center">
+        <input type="text" id="input" placeholder="Type something">
+        <button onclick="copyText()">Input</button>
+    </h1>
+    <h1 style="text-align: center">
+        <input type="text" id="output" placeholder="It'll show here">
+    </h1>
+    <h2 style="text-align: center">
+        <img src="download.jpg">
+    </h2>
+    <script>
+        function copyText()
+        {
+            let inputText = document.getElementById("input").value;
+            document.getElementById("output").value = inputText;
+        }
+    </script>
+    
+</body>
+</html>
